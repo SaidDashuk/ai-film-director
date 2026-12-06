@@ -1,0 +1,6 @@
+interface:
+  display_name: "AI Film Director [by Said Nigmatulin]"
+  short_description: "Сценарии, раскадровки и промпты для съёмки и AI-видео"
+  icon_small: "./assets/director.png"
+  icon_large: "./assets/director.png"
+  default_prompt: "Используй $ai-film-director, чтобы превратить мою сцену в съёмочный план."

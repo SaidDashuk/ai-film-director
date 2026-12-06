@@ -1,0 +1,713 @@
+{
+  "purpose": "Авторские варианты стилизации для промптов. Имена камер и ключевые слова служат художественными ориентирами. Параметры реальной съёмки сверяйте по документации производителя.",
+  "cards": [
+    {
+      "id": "s8_memory_daylight",
+      "camera": "super8",
+      "lens": "zoom_wide",
+      "keywords": [
+        "home_movie",
+        "warm_grain",
+        "gate_weave",
+        "flicker",
+        "intimate_memory"
+      ]
+    },
+    {
+      "id": "s8_anxious_childhood",
+      "camera": "super8",
+      "lens": "wide_prime",
+      "keywords": [
+        "childhood",
+        "unease",
+        "jitter",
+        "overexposed_practicals",
+        "nostalgia"
+      ]
+    },
+    {
+      "id": "r8_archive_fragile",
+      "camera": "regular8",
+      "lens": "fixed_wide",
+      "keywords": [
+        "archive",
+        "brittle_motion",
+        "faded_color",
+        "amateur",
+        "temporal_distance"
+      ]
+    },
+    {
+      "id": "bolex_handmade",
+      "camera": "bolex_h16",
+      "lens": "25mm",
+      "keywords": [
+        "spring_wound",
+        "handmade",
+        "tactile",
+        "student_film",
+        "diary"
+      ]
+    },
+    {
+      "id": "bolex_avant_wide",
+      "camera": "bolex_h16",
+      "lens": "10mm",
+      "keywords": [
+        "avant_garde",
+        "foreground_push",
+        "experimental",
+        "handmade_motion",
+        "raw"
+      ]
+    },
+    {
+      "id": "aaton_observational",
+      "camera": "aaton_xtr",
+      "lens": "16mm",
+      "keywords": [
+        "shoulder_doc",
+        "cat_on_shoulder",
+        "intimate",
+        "street",
+        "realism"
+      ]
+    },
+    {
+      "id": "aaton_close_presence",
+      "camera": "aaton_xtr",
+      "lens": "50mm",
+      "keywords": [
+        "proximity",
+        "character_doc",
+        "operator_presence",
+        "available_light",
+        "realism"
+      ]
+    },
+    {
+      "id": "arri416_indie_city",
+      "camera": "arriflex_416",
+      "lens": "12mm",
+      "keywords": [
+        "super16",
+        "indie_city",
+        "agile",
+        "handheld",
+        "social_realism"
+      ]
+    },
+    {
+      "id": "arri416_long_doc",
+      "camera": "arriflex_416",
+      "lens": "75mm",
+      "keywords": [
+        "compressed_doc",
+        "observation",
+        "portrait",
+        "nervous_realism",
+        "super16"
+      ]
+    },
+    {
+      "id": "film35_classic_wide",
+      "camera": "film35",
+      "lens": "32mm_spherical",
+      "keywords": [
+        "classical_cinema",
+        "narrative",
+        "balanced_perspective",
+        "print_film",
+        "drama"
+      ]
+    },
+    {
+      "id": "film35_classic_portrait",
+      "camera": "film35",
+      "lens": "75mm_spherical",
+      "keywords": [
+        "dramatic_closeup",
+        "studio_drama",
+        "elegant_compression",
+        "classic",
+        "skin"
+      ]
+    },
+    {
+      "id": "panavision_studio",
+      "camera": "panavision_package",
+      "lens": "vintage_primes",
+      "keywords": [
+        "studio_prestige",
+        "hollywood",
+        "period",
+        "confidence",
+        "controlled_light"
+      ]
+    },
+    {
+      "id": "panavision_scope",
+      "camera": "panavision_package",
+      "lens": "anamorphic_2x",
+      "keywords": [
+        "scope",
+        "blockbuster",
+        "horizontal_flare",
+        "oval_bokeh",
+        "prestige"
+      ]
+    },
+    {
+      "id": "alexa_classic_neutral",
+      "camera": "alexa_classic",
+      "lens": "clean_primes",
+      "keywords": [
+        "organic_digital",
+        "neutral_color",
+        "natural_skin",
+        "cinematic",
+        "drama"
+      ]
+    },
+    {
+      "id": "alexa_classic_soft",
+      "camera": "alexa_classic",
+      "lens": "vintage_primes",
+      "keywords": [
+        "soft_organic",
+        "low_contrast",
+        "emotional",
+        "tactile",
+        "feature"
+      ]
+    },
+    {
+      "id": "alexa_mini_rig",
+      "camera": "alexa_mini",
+      "lens": "18mm",
+      "keywords": [
+        "compact_cinema",
+        "rigged",
+        "dynamic",
+        "moving_wide",
+        "premium"
+      ]
+    },
+    {
+      "id": "alexa_mini_intimate",
+      "camera": "alexa_mini",
+      "lens": "50mm",
+      "keywords": [
+        "mobile_portrait",
+        "intimate",
+        "naturalism",
+        "compact",
+        "controlled"
+      ]
+    },
+    {
+      "id": "alexa_lf_signature35",
+      "camera": "alexa_lf",
+      "lens": "signature_35",
+      "keywords": [
+        "large_format",
+        "airy",
+        "warm_skin",
+        "open_shadows",
+        "premium"
+      ]
+    },
+    {
+      "id": "alexa_lf_signature75",
+      "camera": "alexa_lf",
+      "lens": "signature_75",
+      "keywords": [
+        "luxury_portrait",
+        "gentle_falloff",
+        "warm_skin",
+        "separation",
+        "premium"
+      ]
+    },
+    {
+      "id": "mini_lf_moving_wide",
+      "camera": "alexa_mini_lf",
+      "lens": "signature_21",
+      "keywords": [
+        "mobile_large_format",
+        "steadicam",
+        "premium_wide",
+        "spacious",
+        "elegant"
+      ]
+    },
+    {
+      "id": "mini_lf_close_story",
+      "camera": "alexa_mini_lf",
+      "lens": "signature_58",
+      "keywords": [
+        "large_format_closeup",
+        "rich_skin",
+        "premium_drama",
+        "soft_bokeh",
+        "elegant"
+      ]
+    },
+    {
+      "id": "alexa35_master35",
+      "camera": "alexa35",
+      "lens": "master_prime_35",
+      "keywords": [
+        "s35_prestige",
+        "17stop_feel",
+        "clean",
+        "controlled",
+        "hdr_ready"
+      ]
+    },
+    {
+      "id": "alexa35_master100",
+      "camera": "alexa35",
+      "lens": "master_prime_100",
+      "keywords": [
+        "precise_skin",
+        "low_distortion",
+        "compression",
+        "premium_closeup",
+        "contrast"
+      ]
+    },
+    {
+      "id": "alexa35xtreme_slow",
+      "camera": "alexa35_xtreme",
+      "lens": "signature_47",
+      "keywords": [
+        "premium_slow_motion",
+        "elegant",
+        "dense_tonality",
+        "cinematic",
+        "smooth"
+      ]
+    },
+    {
+      "id": "alexa65_epic",
+      "camera": "alexa65",
+      "lens": "40mm_largeformat",
+      "keywords": [
+        "epic_human_scale",
+        "vast_frame",
+        "premium",
+        "grandeur",
+        "spatial_depth"
+      ]
+    },
+    {
+      "id": "alexa65_long",
+      "camera": "alexa65",
+      "lens": "135mm_largeformat",
+      "keywords": [
+        "majestic_compression",
+        "premium_closeup",
+        "epic_drama",
+        "scale",
+        "isolation"
+      ]
+    },
+    {
+      "id": "venice_supreme35",
+      "camera": "sony_venice",
+      "lens": "supreme_35",
+      "keywords": [
+        "premium_fullframe",
+        "gentle_sharpness",
+        "contained_flare",
+        "polished",
+        "feature"
+      ]
+    },
+    {
+      "id": "venice_anamorphic",
+      "camera": "sony_venice",
+      "lens": "anamorphic_50",
+      "keywords": [
+        "luxury_scope",
+        "widescreen_drama",
+        "controlled_flare",
+        "premium",
+        "epic"
+      ]
+    },
+    {
+      "id": "venice2_supreme29",
+      "camera": "sony_venice2",
+      "lens": "supreme_29",
+      "keywords": [
+        "8_6k_workflow",
+        "vfx_friendly",
+        "wide_precision",
+        "premium",
+        "clean"
+      ]
+    },
+    {
+      "id": "venice2_supreme85",
+      "camera": "sony_venice2",
+      "lens": "supreme_85",
+      "keywords": [
+        "controlled_portrait",
+        "gentle_sharpness",
+        "premium_skin",
+        "modern",
+        "depth"
+      ]
+    },
+    {
+      "id": "burano_runandgun",
+      "camera": "sony_burano",
+      "lens": "lightweight_zoom",
+      "keywords": [
+        "solo_operator",
+        "variable_nd",
+        "stabilized_cinema",
+        "docu_premium",
+        "agile"
+      ]
+    },
+    {
+      "id": "burano_prime35",
+      "camera": "sony_burano",
+      "lens": "35mm_prime",
+      "keywords": [
+        "fullframe_naturalism",
+        "compact_premium",
+        "handheld",
+        "efficient",
+        "modern"
+      ]
+    },
+    {
+      "id": "komodo_action",
+      "camera": "red_komodo",
+      "lens": "wide_rectilinear",
+      "keywords": [
+        "global_shutter",
+        "action",
+        "car_rig",
+        "compact",
+        "kinetic"
+      ]
+    },
+    {
+      "id": "komodo_x_modern",
+      "camera": "red_komodo_x",
+      "lens": "35mm_clean",
+      "keywords": [
+        "crisp",
+        "modern_action",
+        "kinetic_commercial",
+        "global_shutter",
+        "punchy"
+      ]
+    },
+    {
+      "id": "vraptor_vv_clean",
+      "camera": "red_vraptor",
+      "lens": "clean_lf_prime",
+      "keywords": [
+        "vistavision",
+        "high_resolution",
+        "glossy",
+        "futuristic",
+        "punch"
+      ]
+    },
+    {
+      "id": "vraptor_x_motion",
+      "camera": "red_vraptor_x",
+      "lens": "wide_clean",
+      "keywords": [
+        "largeformat_global_shutter",
+        "fast_motion",
+        "premium_action",
+        "controlled",
+        "sharp"
+      ]
+    },
+    {
+      "id": "vraptor_x_scope",
+      "camera": "red_vraptor_x",
+      "lens": "anamorphic_2x",
+      "keywords": [
+        "high_energy_scope",
+        "premium_motion",
+        "flare",
+        "oval_bokeh",
+        "epic"
+      ]
+    },
+    {
+      "id": "c400_docu_premium",
+      "camera": "canon_c400",
+      "lens": "cine_zoom",
+      "keywords": [
+        "6k_fullframe",
+        "triple_base_iso",
+        "run_and_gun",
+        "premium_doc",
+        "efficient"
+      ]
+    },
+    {
+      "id": "c400_portrait",
+      "camera": "canon_c400",
+      "lens": "85mm_prime",
+      "keywords": [
+        "canon_skin",
+        "agile_portrait",
+        "modern_naturalism",
+        "compact_cinema",
+        "clean"
+      ]
+    },
+    {
+      "id": "c500ii_classic",
+      "camera": "canon_c500ii",
+      "lens": "vintage_prime",
+      "keywords": [
+        "fullframe_cinema",
+        "emotional",
+        "low_contrast",
+        "human",
+        "feature"
+      ]
+    },
+    {
+      "id": "c500ii_scope",
+      "camera": "canon_c500ii",
+      "lens": "anamorphic_1_8x",
+      "keywords": [
+        "classical_scope",
+        "canon_color",
+        "widescreen_drama",
+        "flare",
+        "premium"
+      ]
+    },
+    {
+      "id": "ursa12k_texture",
+      "camera": "ursa_12k",
+      "lens": "clean_zoom",
+      "keywords": [
+        "detail_rich",
+        "vfx",
+        "texture",
+        "high_resolution",
+        "digital_sharpness"
+      ]
+    },
+    {
+      "id": "ursa12k_softened",
+      "camera": "ursa_12k",
+      "lens": "vintage_prime",
+      "keywords": [
+        "softened_detail",
+        "diffusion",
+        "emotional",
+        "tactile",
+        "indie_premium"
+      ]
+    },
+    {
+      "id": "ursa_cine_12klf",
+      "camera": "ursa_cine_12k_lf",
+      "lens": "warm_largeformat_prime",
+      "keywords": [
+        "rgbw_sensor",
+        "olpf",
+        "16stops",
+        "elegant",
+        "spacious"
+      ]
+    },
+    {
+      "id": "ursa_cine_17k65",
+      "camera": "ursa_cine_17k_65",
+      "lens": "clean_mid_prime",
+      "keywords": [
+        "giant_frame",
+        "65mm_scale",
+        "ultra_detail",
+        "premium",
+        "monumental"
+      ]
+    },
+    {
+      "id": "ronin4d_float",
+      "camera": "dji_ronin4d",
+      "lens": "dl_lens",
+      "keywords": [
+        "4axis_stabilization",
+        "lidar_focus",
+        "floating_camera",
+        "one_man_crew",
+        "kinetic"
+      ]
+    },
+    {
+      "id": "ronin4d_long",
+      "camera": "dji_ronin4d",
+      "lens": "long_lens",
+      "keywords": [
+        "moving_portrait",
+        "aggressive_tracking",
+        "floating_compression",
+        "modern",
+        "precise"
+      ]
+    },
+    {
+      "id": "phantom_macro",
+      "camera": "phantom_highspeed",
+      "lens": "macro",
+      "keywords": [
+        "hyper_slowmo",
+        "splash",
+        "impact",
+        "micro_detail",
+        "laboratory"
+      ]
+    },
+    {
+      "id": "phantom_wide",
+      "camera": "phantom_highspeed",
+      "lens": "wide",
+      "keywords": [
+        "slowmo_environment",
+        "surreal_motion",
+        "hyper_detail",
+        "spectacle",
+        "temporal_stretch"
+      ]
+    },
+    {
+      "id": "broadcast_live",
+      "camera": "broadcast_2_3",
+      "lens": "servo_zoom",
+      "keywords": [
+        "live_tv",
+        "sports",
+        "stage",
+        "deep_dof",
+        "zoom_behavior"
+      ]
+    },
+    {
+      "id": "broadcast_box_lens",
+      "camera": "broadcast_2_3",
+      "lens": "long_box_lens",
+      "keywords": [
+        "stadium",
+        "televised_distance",
+        "compression",
+        "live",
+        "neutral"
+      ]
+    },
+    {
+      "id": "gopro_ultrawide",
+      "camera": "action_cam",
+      "lens": "ultrawide",
+      "keywords": [
+        "helmet_pov",
+        "body_mount",
+        "rugged",
+        "high_speed",
+        "horizon_correction"
+      ]
+    },
+    {
+      "id": "gopro_stylized",
+      "camera": "action_cam",
+      "lens": "anamorphic_mod_feel",
+      "keywords": [
+        "stylized_action",
+        "wide_scope",
+        "less_toy_like",
+        "speed",
+        "flare"
+      ]
+    },
+    {
+      "id": "iphone_native",
+      "camera": "smartphone_flagship",
+      "lens": "native_wide",
+      "keywords": [
+        "computational_hdr",
+        "social_native",
+        "stabilized",
+        "everyday",
+        "crisp"
+      ]
+    },
+    {
+      "id": "iphone_portrait",
+      "camera": "smartphone_flagship",
+      "lens": "tele_module",
+      "keywords": [
+        "social_intimacy",
+        "portrait_mode_feel",
+        "clean_hdr",
+        "modern",
+        "personal"
+      ]
+    },
+    {
+      "id": "drone_geo",
+      "camera": "drone_gimbal",
+      "lens": "wide_eq24",
+      "keywords": [
+        "aerial_reveal",
+        "geography",
+        "stable",
+        "travel",
+        "mapping"
+      ]
+    },
+    {
+      "id": "drone_tele",
+      "camera": "drone_gimbal",
+      "lens": "tele_aerial",
+      "keywords": [
+        "surveillance_aerial",
+        "compressed_from_above",
+        "observation",
+        "distance",
+        "control"
+      ]
+    },
+    {
+      "id": "bodycam_evidence",
+      "camera": "bodycam",
+      "lens": "chest_wide",
+      "keywords": [
+        "evidence",
+        "panic",
+        "impact",
+        "procedural",
+        "first_person"
+      ]
+    },
+    {
+      "id": "cctv_fixed",
+      "camera": "cctv_surveillance",
+      "lens": "fixed_wide",
+      "keywords": [
+        "institutional",
+        "ceiling_view",
+        "unease",
+        "forensic",
+        "detached"
+      ]
+    }
+  ]
+}
